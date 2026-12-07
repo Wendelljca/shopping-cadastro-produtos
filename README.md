@@ -27,10 +27,3 @@ Não precisa de build nem de servidor. É só abrir o arquivo `index.html` no na
 shopping-cadastro-produtos/
 └── index.html   # Formulário de cadastro e tabela de produtos
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
